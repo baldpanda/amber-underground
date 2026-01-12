@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "fact": "This station has the longest escalator on the Underground at 60 metres.",
+    "answer": "Angel",
+    "options": ["Angel", "Hampstead", "Bank", "Holborn"],
+    "category": "station",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 2,
+    "fact": "This is the deepest station on the Underground, at 58.5 metres below ground.",
+    "answer": "Hampstead",
+    "options": ["Hampstead", "Covent Garden", "Angel", "Bank"],
+    "category": "station",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 3,
+    "fact": "This line is the oldest underground railway in the world, opened in 1863.",
+    "answer": "Metropolitan",
+    "options": ["Metropolitan", "District", "Circle", "Hammersmith & City"],
+    "category": "line",
+    "lineColor": "#9B0056"
+  },
+  {
+    "id": 4,
+    "fact": "This station's name contains all five vowels (A, E, I, O, U).",
+    "answer": "Mansion House",
+    "options": ["Mansion House", "South Ealing", "Blackfriars", "Westminster"],
+    "category": "station",
+    "lineColor": "#007D32"
+  },
+  {
+    "id": 5,
+    "fact": "This is the busiest station on the network, with over 100 million passengers annually.",
+    "answer": "Waterloo",
+    "options": ["Waterloo", "King's Cross St. Pancras", "Victoria", "Oxford Circus"],
+    "category": "station",
+    "lineColor": "#894E24"
+  },
+  {
+    "id": 6,
+    "fact": "This line was the first on the Underground to have automatic train operation.",
+    "answer": "Victoria",
+    "options": ["Victoria", "Jubilee", "Central", "Northern"],
+    "category": "line",
+    "lineColor": "#0098D4"
+  },
+  {
+    "id": 7,
+    "fact": "This station's platform is curved so severely that mirrors and CCTV are used to help drivers see passengers.",
+    "answer": "Bank",
+    "options": ["Bank", "Embankment", "Piccadilly Circus", "Leicester Square"],
+    "category": "station",
+    "lineColor": "#DC241F"
+  },
+  {
+    "id": 8,
+    "fact": "This line connects with every other Underground line at some point.",
+    "answer": "Jubilee",
+    "options": ["Jubilee", "Circle", "District", "Metropolitan"],
+    "category": "line",
+    "lineColor": "#A0A5A9"
+  },
+  {
+    "id": 9,
+    "fact": "This ghost station closed in 1994 and was used as a set for films like Atonement and V for Vendetta.",
+    "answer": "Aldwych",
+    "options": ["Aldwych", "Down Street", "Brompton Road", "British Museum"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 10,
+    "fact": "This station has the most platforms of any Underground station, with ten.",
+    "answer": "Baker Street",
+    "options": ["Baker Street", "King's Cross St. Pancras", "Moorgate", "Liverpool Street"],
+    "category": "station",
+    "lineColor": "#9B0056"
+  },
+  {
+    "id": 11,
+    "fact": "This is the only line that runs entirely underground with no outdoor sections.",
+    "answer": "Victoria",
+    "options": ["Victoria", "Waterloo & City", "Central", "Bakerloo"],
+    "category": "line",
+    "lineColor": "#0098D4"
+  },
+  {
+    "id": 12,
+    "fact": "This station is associated with Sherlock Holmes and features a statue of the famous detective.",
+    "answer": "Baker Street",
+    "options": ["Baker Street", "Marylebone", "Bond Street", "Oxford Circus"],
+    "category": "station",
+    "lineColor": "#9B0056"
+  },
+  {
+    "id": 13,
+    "fact": "This line has only two stations and is the shortest on the network at 2.4km.",
+    "answer": "Waterloo & City",
+    "options": ["Waterloo & City", "East London", "Victoria", "Jubilee"],
+    "category": "line",
+    "lineColor": "#95CDBA"
+  },
+  {
+    "id": 14,
+    "fact": "This station was originally called Gillespie Road before being renamed after a football club in 1932.",
+    "answer": "Arsenal",
+    "options": ["Arsenal", "West Ham", "Wembley Park", "Stamford Brook"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 15,
+    "fact": "The famous phrase 'Mind the Gap' was first recorded for the Northern line at this station in 1968.",
+    "answer": "Embankment",
+    "options": ["Embankment", "Bank", "Westminster", "Charing Cross"],
+    "category": "station",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 16,
+    "fact": "This line runs in a complete loop around central London, sharing most of its track with other lines.",
+    "answer": "Circle",
+    "options": ["Circle", "Metropolitan", "Hammersmith & City", "District"],
+    "category": "line",
+    "lineColor": "#FFD300"
+  },
+  {
+    "id": 17,
+    "fact": "This station has a memorial to those who died in the 7/7 terrorist attacks of 2005.",
+    "answer": "King's Cross St. Pancras",
+    "options": ["King's Cross St. Pancras", "Russell Square", "Edgware Road", "Aldgate"],
+    "category": "station",
+    "lineColor": "#F3A9BB"
+  },
+  {
+    "id": 18,
+    "fact": "This closed station was used as a shelter by Winston Churchill's War Cabinet during World War II.",
+    "answer": "Down Street",
+    "options": ["Down Street", "Aldwych", "Clapham South", "Chancery Lane"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 19,
+    "fact": "This line is coloured brown on the tube map and runs from Harrow & Wealdstone to Elephant & Castle.",
+    "answer": "Bakerloo",
+    "options": ["Bakerloo", "Central", "Northern", "Piccadilly"],
+    "category": "line",
+    "lineColor": "#B36305"
+  },
+  {
+    "id": 20,
+    "fact": "This station's spiral staircase has 193 steps, making it inadvisable for those with mobility issues.",
+    "answer": "Covent Garden",
+    "options": ["Covent Garden", "Russell Square", "Goodge Street", "Holborn"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 21,
+    "fact": "This station is the westernmost on the Underground network.",
+    "answer": "Heathrow Terminal 5",
+    "options": ["Heathrow Terminal 5", "Uxbridge", "Ealing Broadway", "Richmond"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 22,
+    "fact": "This station is the northernmost on the Underground network, in Buckinghamshire.",
+    "answer": "Chesham",
+    "options": ["Chesham", "High Barnet", "Cockfosters", "Stanmore"],
+    "category": "station",
+    "lineColor": "#9B0056"
+  },
+  {
+    "id": 23,
+    "fact": "This line was opened in 1979 to commemorate the Queen's Silver Jubilee.",
+    "answer": "Jubilee",
+    "options": ["Jubilee", "Victoria", "Elizabeth", "Piccadilly"],
+    "category": "line",
+    "lineColor": "#A0A5A9"
+  },
+  {
+    "id": 24,
+    "fact": "This is the longest line on the Underground, stretching over 74km.",
+    "answer": "Central",
+    "options": ["Central", "District", "Piccadilly", "Metropolitan"],
+    "category": "line",
+    "lineColor": "#DC241F"
+  },
+  {
+    "id": 25,
+    "fact": "This station is the only one on the network to be named after a pub - The Angel Inn.",
+    "answer": "Angel",
+    "options": ["Angel", "Royal Oak", "Elephant & Castle", "Swiss Cottage"],
+    "category": "station",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 26,
+    "fact": "This station served the British Museum until 1933 when Holborn was extended.",
+    "answer": "British Museum",
+    "options": ["British Museum", "Russell Square", "Tottenham Court Road", "Chancery Lane"],
+    "category": "station",
+    "lineColor": "#DC241F"
+  },
+  {
+    "id": 27,
+    "fact": "This line is coloured dark blue on the tube map and serves Heathrow Airport.",
+    "answer": "Piccadilly",
+    "options": ["Piccadilly", "Central", "Victoria", "Northern"],
+    "category": "line",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 28,
+    "fact": "This station has the shortest distance to the next station - only 260 metres to Leicester Square.",
+    "answer": "Covent Garden",
+    "options": ["Covent Garden", "Charing Cross", "Holborn", "Piccadilly Circus"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 29,
+    "fact": "This line was the first deep-level tube line, opened in 1890 as the City & South London Railway.",
+    "answer": "Northern",
+    "options": ["Northern", "Central", "Bakerloo", "Piccadilly"],
+    "category": "line",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 30,
+    "fact": "This station's platforms are located directly beneath the main line station's platforms.",
+    "answer": "Waterloo",
+    "options": ["Waterloo", "Victoria", "Liverpool Street", "Paddington"],
+    "category": "station",
+    "lineColor": "#894E24"
+  },
+  {
+    "id": 31,
+    "fact": "This line has the most stations on the Underground network with 50.",
+    "answer": "District",
+    "options": ["District", "Central", "Piccadilly", "Northern"],
+    "category": "line",
+    "lineColor": "#007D32"
+  },
+  {
+    "id": 32,
+    "fact": "This station is the only one named after a Royal residence.",
+    "answer": "Buckingham Palace",
+    "options": ["Victoria", "Westminster", "St. James's Park", "Green Park"],
+    "category": "station",
+    "lineColor": "#0098D4"
+  },
+  {
+    "id": 33,
+    "fact": "This station opened in 1906 and is the only one designed by architect Leslie Green still with its original ox-blood tiles on all platforms.",
+    "answer": "Holloway Road",
+    "options": ["Holloway Road", "Arsenal", "Caledonian Road", "York Road"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 34,
+    "fact": "This station is named after a now-demolished prison that stood nearby.",
+    "answer": "Holloway Road",
+    "options": ["Old Street", "Angel", "Holloway Road", "Caledonian Road"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 35,
+    "fact": "This is the southernmost station on the Underground network.",
+    "answer": "Morden",
+    "options": ["Morden", "Brixton", "Wimbledon", "Tooting Broadway"],
+    "category": "station",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 36,
+    "fact": "This line is coloured light blue on the tube map and runs entirely within Zone 1.",
+    "answer": "Victoria",
+    "options": ["Waterloo & City", "Victoria", "Jubilee", "Northern"],
+    "category": "line",
+    "lineColor": "#95CDBA"
+  },
+  {
+    "id": 37,
+    "fact": "This station was originally going to be called 'Euston Road' before being named after a nearby square.",
+    "answer": "Warren Street",
+    "options": ["Warren Street", "Euston Square", "Euston", "Great Portland Street"],
+    "category": "station",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 38,
+    "fact": "This station closed in 1932 after only 26 years, making it one of the shortest-lived stations.",
+    "answer": "Brompton Road",
+    "options": ["Brompton Road", "Down Street", "York Road", "South Kentish Town"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 39,
+    "fact": "This line has the highest frequency of any Underground line, with trains every 2 minutes at peak times.",
+    "answer": "Victoria",
+    "options": ["Victoria", "Central", "Jubilee", "Northern"],
+    "category": "line",
+    "lineColor": "#0098D4"
+  },
+  {
+    "id": 40,
+    "fact": "This station's distinctive design includes a large stained glass window by Brian Clarke.",
+    "answer": "Tottenham Court Road",
+    "options": ["Tottenham Court Road", "Oxford Circus", "Covent Garden", "Leicester Square"],
+    "category": "station",
+    "lineColor": "#DC241F"
+  },
+  {
+    "id": 41,
+    "fact": "This station is where the famous 'Tube Mice' were first photographed in 2016.",
+    "answer": "Bank",
+    "options": ["Bank", "Monument", "Liverpool Street", "Waterloo"],
+    "category": "station",
+    "lineColor": "#DC241F"
+  },
+  {
+    "id": 42,
+    "fact": "This is the only station where you can change between all four sub-surface lines.",
+    "answer": "Aldgate East",
+    "options": ["Liverpool Street", "Baker Street", "King's Cross St. Pancras", "Aldgate East"],
+    "category": "station",
+    "lineColor": "#F3A9BB"
+  },
+  {
+    "id": 43,
+    "fact": "This line was extended to Stratford in time for the 2012 Olympic Games.",
+    "answer": "Jubilee",
+    "options": ["Jubilee", "Central", "DLR", "Overground"],
+    "category": "line",
+    "lineColor": "#A0A5A9"
+  },
+  {
+    "id": 44,
+    "fact": "This station has a unique feature - a memorial bench on the platform for the late owner of the 'Mind the Gap' voice.",
+    "answer": "Embankment",
+    "options": ["Embankment", "Westminster", "Waterloo", "Charing Cross"],
+    "category": "station",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 45,
+    "fact": "This station sits on the site of an execution ground where over 50,000 people were hanged.",
+    "answer": "Marble Arch",
+    "options": ["Marble Arch", "Tower Hill", "Temple", "Bank"],
+    "category": "station",
+    "lineColor": "#DC241F"
+  },
+  {
+    "id": 46,
+    "fact": "This is the easternmost station on the Underground network.",
+    "answer": "Upminster",
+    "options": ["Upminster", "Barking", "Epping", "Stratford"],
+    "category": "station",
+    "lineColor": "#007D32"
+  },
+  {
+    "id": 47,
+    "fact": "This line crosses the Thames more times than any other - eleven times in total.",
+    "answer": "District",
+    "options": ["District", "Northern", "Jubilee", "Bakerloo"],
+    "category": "line",
+    "lineColor": "#007D32"
+  },
+  {
+    "id": 48,
+    "fact": "This station was the original terminus of the Metropolitan Railway in 1863.",
+    "answer": "Farringdon",
+    "options": ["Farringdon", "Paddington", "King's Cross", "Baker Street"],
+    "category": "station",
+    "lineColor": "#F3A9BB"
+  },
+  {
+    "id": 49,
+    "fact": "This station was named after a forest that once covered much of Essex.",
+    "answer": "Epping",
+    "options": ["Epping", "Theydon Bois", "Loughton", "Woodford"],
+    "category": "station",
+    "lineColor": "#DC241F"
+  },
+  {
+    "id": 50,
+    "fact": "This line is known as 'The Drain' due to its original dark, damp tunnels.",
+    "answer": "Waterloo & City",
+    "options": ["Waterloo & City", "Northern", "Bakerloo", "Metropolitan"],
+    "category": "line",
+    "lineColor": "#95CDBA"
+  },
+  {
+    "id": 51,
+    "fact": "This station has its own champagne bar, the longest in Europe.",
+    "answer": "St Pancras International",
+    "options": ["King's Cross St. Pancras", "Liverpool Street", "Paddington", "Victoria"],
+    "category": "station",
+    "lineColor": "#F3A9BB"
+  },
+  {
+    "id": 52,
+    "fact": "This line was the first to use automatic doors on trains in 1938.",
+    "answer": "Northern",
+    "options": ["Northern", "Central", "Bakerloo", "Piccadilly"],
+    "category": "line",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 53,
+    "fact": "This station's tiles feature a distinctive Sherlock Holmes silhouette pattern.",
+    "answer": "Baker Street",
+    "options": ["Baker Street", "Marylebone", "Bond Street", "Regent's Park"],
+    "category": "station",
+    "lineColor": "#9B0056"
+  },
+  {
+    "id": 54,
+    "fact": "This line's trains are the oldest still running on the network, from the 1970s.",
+    "answer": "Bakerloo",
+    "options": ["Bakerloo", "Metropolitan", "District", "Circle"],
+    "category": "line",
+    "lineColor": "#B36305"
+  },
+  {
+    "id": 55,
+    "fact": "This station is built directly above an underground river, the River Fleet.",
+    "answer": "Farringdon",
+    "options": ["Farringdon", "Blackfriars", "Temple", "Bank"],
+    "category": "station",
+    "lineColor": "#F3A9BB"
+  },
+  {
+    "id": 56,
+    "fact": "This station has a unique spiral ramp instead of stairs or escalators at one entrance.",
+    "answer": "Paddington",
+    "options": ["Paddington", "Bank", "Canary Wharf", "Westminster"],
+    "category": "station",
+    "lineColor": "#B36305"
+  },
+  {
+    "id": 57,
+    "fact": "This line was originally called the Fleet Line before being renamed in 1977.",
+    "answer": "Jubilee",
+    "options": ["Jubilee", "Victoria", "Metropolitan", "Northern"],
+    "category": "line",
+    "lineColor": "#A0A5A9"
+  },
+  {
+    "id": 58,
+    "fact": "This station is the only one on the Underground named after a hospital.",
+    "answer": "Great Ormond Street",
+    "options": ["St Bartholomew's", "Charing Cross", "Moorgate", "Russell Square"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 59,
+    "fact": "This station was temporarily renamed 'Gareth Southgate' in 2021 after England's Euro success.",
+    "answer": "Southgate",
+    "options": ["Southgate", "Arsenal", "Wembley Park", "Seven Sisters"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 60,
+    "fact": "This is the only Underground station with a name that doesn't contain any letters from the word 'mackerel'.",
+    "answer": "St John's Wood",
+    "options": ["St John's Wood", "Bond Street", "Bank", "Pimlico"],
+    "category": "station",
+    "lineColor": "#A0A5A9"
+  },
+  {
+    "id": 61,
+    "fact": "This line was originally two separate railways - the Charing Cross branch and the Edgware branch.",
+    "answer": "Northern",
+    "options": ["Northern", "Central", "Bakerloo", "Metropolitan"],
+    "category": "line",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 62,
+    "fact": "This station is closest to Buckingham Palace.",
+    "answer": "Victoria",
+    "options": ["Green Park", "St. James's Park", "Victoria", "Hyde Park Corner"],
+    "category": "station",
+    "lineColor": "#0098D4"
+  },
+  {
+    "id": 63,
+    "fact": "This station features artwork by Eduardo Paolozzi in its ticket hall.",
+    "answer": "Tottenham Court Road",
+    "options": ["Tottenham Court Road", "Leicester Square", "Oxford Circus", "Covent Garden"],
+    "category": "station",
+    "lineColor": "#DC241F"
+  },
+  {
+    "id": 64,
+    "fact": "This line has two separate branches in the north and south, known as the 'Bank' and 'Charing Cross' branches.",
+    "answer": "Northern",
+    "options": ["Northern", "Central", "Victoria", "Piccadilly"],
+    "category": "line",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 65,
+    "fact": "This station is the closest to Wembley Stadium.",
+    "answer": "Wembley Park",
+    "options": ["Wembley Park", "Wembley Central", "Wembley Stadium", "Preston Road"],
+    "category": "station",
+    "lineColor": "#A0A5A9"
+  },
+  {
+    "id": 66,
+    "fact": "This station was used as an air raid shelter during the Blitz and could hold 8,000 people.",
+    "answer": "Aldwych",
+    "options": ["Aldwych", "Clapham South", "Down Street", "Stockwell"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 67,
+    "fact": "This line is coloured pink on the tube map.",
+    "answer": "Hammersmith & City",
+    "options": ["Hammersmith & City", "Circle", "Metropolitan", "District"],
+    "category": "line",
+    "lineColor": "#F3A9BB"
+  },
+  {
+    "id": 68,
+    "fact": "This station was opened by the Prince of Wales (later Edward VII) in 1863.",
+    "answer": "Farringdon",
+    "options": ["Farringdon", "Baker Street", "Paddington", "King's Cross"],
+    "category": "station",
+    "lineColor": "#F3A9BB"
+  },
+  {
+    "id": 69,
+    "fact": "This line has trains that can run on both third-rail and overhead wire power.",
+    "answer": "Metropolitan",
+    "options": ["Metropolitan", "District", "Circle", "Hammersmith & City"],
+    "category": "line",
+    "lineColor": "#9B0056"
+  },
+  {
+    "id": 70,
+    "fact": "This is the only station where three tube lines cross at different levels.",
+    "answer": "Bank",
+    "options": ["Bank", "Oxford Circus", "King's Cross St. Pancras", "Green Park"],
+    "category": "station",
+    "lineColor": "#DC241F"
+  },
+  {
+    "id": 71,
+    "fact": "This station was closed in 1994 and is now available for private hire as an event space.",
+    "answer": "Aldwych",
+    "options": ["Aldwych", "Down Street", "Brompton Road", "British Museum"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 72,
+    "fact": "This is the only Underground station with direct access to a major London museum.",
+    "answer": "South Kensington",
+    "options": ["South Kensington", "Westminster", "Charing Cross", "St. Paul's"],
+    "category": "station",
+    "lineColor": "#003688"
+  },
+  {
+    "id": 73,
+    "fact": "This line was originally built by the Great Northern & City Railway and later absorbed into the tube.",
+    "answer": "Northern",
+    "options": ["Northern", "Victoria", "Piccadilly", "Central"],
+    "category": "line",
+    "lineColor": "#000000"
+  },
+  {
+    "id": 74,
+    "fact": "This station is the closest to the Tower of London.",
+    "answer": "Tower Hill",
+    "options": ["Tower Hill", "Monument", "Bank", "London Bridge"],
+    "category": "station",
+    "lineColor": "#007D32"
+  },
+  {
+    "id": 75,
+    "fact": "This line is coloured grey/silver on the modern tube map.",
+    "answer": "Jubilee",
+    "options": ["Jubilee", "Victoria", "Northern", "Metropolitan"],
+    "category": "line",
+    "lineColor": "#A0A5A9"
+  }
+]
