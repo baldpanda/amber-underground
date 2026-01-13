@@ -249,8 +249,8 @@
   },
   {
     "id": 32,
-    "fact": "This station is the only one named after a Royal residence.",
-    "answer": "Buckingham Palace",
+    "fact": "This station is named after a Royal Park and is the closest Underground station to Buckingham Palace.",
+    "answer": "St. James's Park",
     "options": ["Victoria", "Westminster", "St. James's Park", "Green Park"],
     "category": "station",
     "lineColor": "#0098D4"
@@ -401,8 +401,8 @@
   },
   {
     "id": 51,
-    "fact": "This station has its own champagne bar, the longest in Europe.",
-    "answer": "St Pancras International",
+    "fact": "This station complex includes St Pancras International, home to the longest champagne bar in Europe.",
+    "answer": "King's Cross St. Pancras",
     "options": ["King's Cross St. Pancras", "Liverpool Street", "Paddington", "Victoria"],
     "category": "station",
     "lineColor": "#F3A9BB"
@@ -457,9 +457,9 @@
   },
   {
     "id": 58,
-    "fact": "This station is the only one on the Underground named after a hospital.",
-    "answer": "Great Ormond Street",
-    "options": ["St Bartholomew's", "Charing Cross", "Moorgate", "Russell Square"],
+    "fact": "This station is the closest Underground station to Great Ormond Street Hospital.",
+    "answer": "Russell Square",
+    "options": ["Holborn", "Chancery Lane", "King's Cross St. Pancras", "Russell Square"],
     "category": "station",
     "lineColor": "#003688"
   },
